@@ -223,3 +223,55 @@ body:not(.home) > footer,
   body:not(.home) main p,body:not(.home) main li,
   .legal-content p,.legal-content li{font-size:13px;line-height:1.8}
 }
+
+
+/* AJUSTE DE CAJA EDITORIAL: CENTRADO, MÁRGENES Y TEXTO JUSTIFICADO */
+body:not(.home) > main:not(.legal-content){
+  display:block;
+  box-sizing:border-box;
+  width: min(1080px, calc(100% - 64px));
+  max-width:1080px;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  padding-left:clamp(34px,6.2vw,78px) !important;
+  padding-right:clamp(34px,6.2vw,78px) !important;
+}
+body:not(.home) > main:not(.legal-content) > p:not(.meta),
+body:not(.home) > main:not(.legal-content) > section p,
+body:not(.home) > main:not(.legal-content) > ul,
+body:not(.home) > main:not(.legal-content) > ol,
+body:not(.home) > main:not(.legal-content) > section li{
+  text-align:justify;
+  text-justify:inter-word;
+  hyphens:auto;
+}
+body:not(.home) > main:not(.legal-content) > h1,
+body:not(.home) > main:not(.legal-content) > h2,
+body:not(.home) > main:not(.legal-content) > h3{
+  text-align:left;
+}
+.legal-content{
+  box-sizing:border-box;
+  width:min(1080px,calc(100% - 64px)) !important;
+  max-width:1080px !important;
+  margin-left:auto !important;
+  margin-right:auto !important;
+  padding-left:clamp(34px,6.2vw,78px) !important;
+  padding-right:clamp(34px,6.2vw,78px) !important;
+}
+.legal-content p,
+.legal-content li{
+  text-align:justify;
+  text-justify:inter-word;
+  hyphens:auto;
+}
+.legal-content h1,.legal-content h2,.legal-content h3,
+.legal-content th,.legal-content td{text-align:left}
+@media(max-width:700px){
+  body:not(.home) > main:not(.legal-content),
+  .legal-content{
+    width:calc(100% - 28px) !important;
+    padding-left:20px !important;
+    padding-right:20px !important;
+  }
+}
