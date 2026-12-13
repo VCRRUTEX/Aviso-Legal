@@ -9,7 +9,7 @@
     { href: '../cookies/index.html', label: 'Política de cookies' },
     { href: '../contrato/index.html', label: 'Contrato de encargo' }
   ];
-  const current = location.pathname.replace(/\/+$/, '/') ;
+  const current = location.pathname.endsWith('.html') ? location.pathname : location.pathname.replace(/\/+$/, '') + '/index.html';
   const index = documents.findIndex(doc => current.endsWith(doc.href.replace('../','')));
   const slug = text => text.toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g,'')
     .replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
@@ -75,6 +75,9 @@
   top.textContent = '↑ Índice';
   top.setAttribute('aria-label','Regresar al índice');
   document.body.appendChild(top);
+  const updateTop = () => top.classList.toggle('visible', window.scrollY > 420);
+  window.addEventListener('scroll', updateTop, { passive: true });
+  updateTop();
 
   const style = document.createElement('style');
   style.textContent = 'html{scroll-padding-top:28px} main h2,main h3{scroll-margin-top:26px}';
