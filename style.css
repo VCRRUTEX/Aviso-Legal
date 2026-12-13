@@ -326,3 +326,30 @@ body:not(.home) > footer{
     border-radius:13px !important;
   }
 }
+
+
+/* FIX DEFINITIVO DE ANCHO Y CENTRADO · CACHE BUST 2026-12-13c */
+html,body{min-height:100%;}
+body:not(.home) main{
+  display:block !important;
+  float:none !important;
+  position:relative;
+  width: min(1000px, calc(100% - 80px)) !important;
+  max-width:1000px !important;
+  margin:48px auto 80px !important;
+  padding:56px 72px !important;
+  box-sizing:border-box !important;
+  background:#fff !important;
+  border:1px solid #e1e8f0 !important;
+  border-radius:18px !important;
+  box-shadow:0 22px 64px rgba(7,26,48,.10) !important;
+}
+body:not(.home) main p,body:not(.home) main li{
+  text-align:justify !important;
+  text-justify:inter-word;
+  hyphens:auto;
+}
+body:not(.home) main table{width:100%;max-width:100%;}
+@media(max-width:700px){
+ body:not(.home) main{width:calc(100% - 28px) !important;margin:18px auto 38px !important;padding:24px 20px !important;border-radius:14px !important;}
+}
