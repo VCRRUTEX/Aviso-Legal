@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 :root{--ink:#0b1728;--navy:#071426;--blue:#123e80;--cyan:#4fc4d6;--gold:#d9ad61;--muted:#68778a;--line:#e2e8f0;--paper:#f5f7fa}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.65}a{color:inherit;text-decoration:none}.home{overflow-x:hidden}.ambient{position:absolute;pointer-events:none;filter:blur(90px);opacity:.25;border-radius:50%}.ambient-one{width:380px;height:380px;background:#1d66a8;top:80px;right:5%}.ambient-two{width:260px;height:260px;background:#2b9eac;top:380px;left:-130px}
 .site-header{height:82px;padding:0 max(5.5vw,24px);display:flex;align-items:center;justify-content:space-between;position:relative;z-index:2;background:#071426;color:#fff;border-bottom:1px solid #ffffff17}.brand{display:flex;align-items:center;gap:12px}.brand-mark{width:39px;height:39px;border:1px solid #d9ad61;border-radius:12px;display:grid;place-items:center;color:#f0c77d;font:800 23px Manrope;transform:rotate(-5deg)}.brand strong{display:block;font:800 16px Manrope;letter-spacing:.13em}.brand em{font-style:normal;color:#e0b96f}.brand small{display:block;font-size:9px;letter-spacing:.28em;color:#aab7c8;margin-top:1px}.top-nav{display:flex;gap:34px;font-size:13px;color:#bdc9d7}.top-nav a:hover,.header-link:hover{color:#f0c77d}.header-link{font-size:12px;color:#e5c27f;border:1px solid #ffffff2c;border-radius:30px;padding:10px 16px}.header-link span{margin-left:8px}
@@ -16,7 +17,6 @@
    La documentación conserva el contenido; esta capa unifica
    su presentación con la identidad visual de la portada.
    ========================================================= */
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 body:not(.home){
   min-height:100vh;
