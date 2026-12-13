@@ -275,3 +275,54 @@ body:not(.home) > main:not(.legal-content) > h3{
     padding-right:20px !important;
   }
 }
+
+
+/* PRESENTACIÓN DEFINITIVA · HOJA CENTRADA COMO LA PORTADA */
+body:not(.home) main{
+  display:block !important;
+  box-sizing:border-box !important;
+  width: min(1080px, calc(100% - 72px)) !important;
+  max-width:1080px !important;
+  margin:42px auto 76px !important;
+  padding:clamp(32px,5.5vw,72px) !important;
+  background:#fff !important;
+  border:1px solid #e2e8f0 !important;
+  border-radius:18px !important;
+  box-shadow:0 24px 70px rgba(16,42,67,.09) !important;
+}
+body:not(.home) main p,
+body:not(.home) main li{
+  text-align:justify !important;
+  text-justify:inter-word;
+  hyphens:auto;
+}
+body:not(.home) main h1,
+body:not(.home) main h2,
+body:not(.home) main h3,
+body:not(.home) main nav,
+body:not(.home) main table,
+body:not(.home) main .meta{
+  text-align:left;
+}
+body:not(.home) main table{
+  width:100% !important;
+  max-width:100% !important;
+  margin:22px auto 30px !important;
+}
+body:not(.home) main .toc{
+  width:100%;
+  box-sizing:border-box;
+}
+body:not(.home) > footer{
+  text-align:center;
+  padding:28px 20px;
+  line-height:1.9;
+}
+@media(max-width:700px){
+  body:not(.home) main{
+    width:calc(100% - 28px) !important;
+    margin:16px auto 36px !important;
+    padding:22px 18px !important;
+    border-radius:13px !important;
+  }
+}
